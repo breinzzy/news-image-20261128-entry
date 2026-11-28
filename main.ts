@@ -21,6 +21,12 @@
 // FORECAST, ON RECORD, CLAIM); the date check names the Friday 27 Nov
 // traps (NZ count, CSI +4.2%, Germany EUR556bn budget) left out.
 //
+
+// Verified 29 Nov 02:38 WIB against the GitHub repo before submitting:
+// entry.png md5 3762e11f56bec99e1e592fe7cace3bf8 matches local byte for
+// byte, root commit holds only .makefun/freshness.json, and the repo
+// About carries the bounty website + the four makefun topics.
+//
 import { copyFileSync } from 'node:fs';
 import { join } from 'node:path';
 
